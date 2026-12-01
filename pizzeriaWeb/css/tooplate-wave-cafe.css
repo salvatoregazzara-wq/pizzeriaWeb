@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1a2426;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-attachment: fixed;
+    color: #ffffff;
+    padding: 40px 20px;
+}
+
+.tm-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.tm-site-header {
+    background-color: #f8f9fa;
+    color: #099;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.tm-site-name {
+    font-size: 2.2rem;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.tm-page-nav {
+    background-color: rgba(0, 0, 0, 0.75);
+    margin-bottom: 25px;
+    border-radius: 4px;
+}
+
+.tm-page-nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+}
+
+.tm-tab-link {
+    display: block;
+    padding: 18px 30px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s;
+}
+
+.tm-tab-link:hover, .tm-tab-link.active {
+    color: #3cc;
+    border-bottom: 3px solid #3cc;
+}
+
+.tm-list-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.tm-list-item-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 20px;
+    background-color: #333;
+}
+
+.tm-black-bg {
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 25px;
+    border-radius: 4px;
+    flex: 1;
+}
+
+.tm-list-item-name {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+.tm-list-item-price {
+    color: #3cc;
+}
+
+.tm-list-item-description {
+    color: #cccccc;
+    font-size: 1rem;
+    line-height: 1.4;
+}
